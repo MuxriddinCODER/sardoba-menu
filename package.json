@@ -1,0 +1,13 @@
+{
+  "name": "sardoba-menu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sardoba — QR menyu sayti (Cloudflare Workers + D1)",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.171.0"
+  }
+}
